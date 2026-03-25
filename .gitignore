@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+
+# Common environment names
+env/
+venv/
+.venv/
+ENV/
